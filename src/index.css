@@ -1,0 +1,76 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-app: #FAF6F0;
+    --bg-backdrop: #F0E8DE;
+    --bg-surface: #FFFFFF;
+    --border-subtle: #E8DFD5;
+    --text-primary: #1F1A17;
+    --text-muted: #6E625A;
+    --accent: #C85A32;
+    --accent-hover: #A94622;
+    --accent-soft: #F5E6DF;
+    --warn-bg: #FEF3C7;
+    --warn-border: #D97706;
+    --warn-text: #92400E;
+    --success-bg: #D1FAE5;
+    --success-border: #059669;
+    --success-text: #065F46;
+  }
+
+  .dark {
+    --bg-app: #171311;
+    --bg-backdrop: #0E0B0A;
+    --bg-surface: #231D1A;
+    --border-subtle: #3A302B;
+    --text-primary: #F5EFEA;
+    --text-muted: #B8ABA2;
+    --accent: #E06D44;
+    --accent-hover: #C85A32;
+    --accent-soft: #3B251D;
+    --warn-bg: rgba(217, 119, 6, 0.16);
+    --warn-border: #F59E0B;
+    --warn-text: #FCD34D;
+    --success-bg: rgba(5, 150, 105, 0.18);
+    --success-border: #10B981;
+    --success-text: #6EE7B7;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: var(--bg-backdrop);
+    color: var(--text-primary);
+    font-family:
+      'Noto Sans',
+      'Noto Sans Devanagari',
+      'Noto Sans Tamil',
+      'Noto Sans Kannada',
+      'Noto Sans Bengali',
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@keyframes karegar-wave {
+  0%,
+  100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.karegar-wave-bar {
+  transform-origin: center;
+  animation: karegar-wave 0.9s ease-in-out infinite;
+}
